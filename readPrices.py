@@ -1,9 +1,8 @@
 import pandas
 
-def readList():
+def readPrices():
     try :
         df = pandas.read_excel('groceryPrices.xlsx')
-        print(df)
     except FileNotFoundError:
         print("that file isn't real mate")
     except ModuleNotFoundError:

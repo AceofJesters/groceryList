@@ -7,11 +7,16 @@
 - run and interfaced through command line
 
 ### Inputs
-- (r)emove: remove an item from the grocery list
+A list of these inputs can be viewed by asking for (h)elp
 - (a)dd: add an item to the grocery list
+- (b)udget set: set the grocery trip budget
+- (e)xit: 
+- (h)elp: list commands that can be run by the user
+- (m)ake list: user will write out a list of things they want to buy
+- (p)rint list: save current list to a .txt file
+- (r)emove: remove an item from the grocery list
 - (s)ummarise: print the grocery list, including individual item prices and the total price
 - (t)ax toggle: toggle whether or not to account for tax
-- (b)udget set: set the grocery trip budget
 
 ## Key features
 
